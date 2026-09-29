@@ -1,6 +1,6 @@
 # Leslie0319
 
-Graduate student at the **University of Chinese Academy of Sciences (UCAS)**, currently studying cryptography and privacy-preserving computation.
+Graduate student at the **University of Chinese Academy of Sciences (UCAS)**, studying cryptography with research interests in **cryptanalytic methods for AI models**, particularly neural-network model extraction and parameter recovery, as well as AI-assisted cryptanalysis.
 
 I founded **Zero Matrix Technology**, where I work on software projects involving full-stack development, automation, and data tooling.
 
