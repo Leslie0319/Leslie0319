@@ -1,10 +1,24 @@
 # Leslie0319
 
-Graduate student at the **University of Chinese Academy of Sciences (UCAS)**, studying cryptography with research interests in **cryptanalytic methods for AI models**, particularly neural-network model extraction and parameter recovery, as well as AI-assisted cryptanalysis.
+I’m a graduate student in cryptography at the **University of Chinese Academy of Sciences (UCAS)**. My research interests center on **large language model (LLM) architectures** and **cryptanalytic model extraction (CME)**. I’m particularly interested in how interactions between attention and feed-forward layers within a Transformer block affect parameter recovery.
 
 I founded **Zero Matrix Technology**, where I work on software projects involving full-stack development, automation, and data tooling.
 
 ## Featured Projects
+
+### 🌇 [Afterglow · 余晖](https://github.com/Leslie0319/Afterglow)
+
+A native macOS menu bar app that turns taps on the space bar into looping light patterns for the Apple logo on a MacBook Pro. Hardware control is experimental and limited to select models. Other Macs can preview the effects on screen.
+
+**Engineering highlights**
+
+- Records the timing of up to 16 taps and encodes the rhythm as a short, shareable text string
+- Supports steady light, breathing effects, and custom rhythms through a shared brightness controller
+- Lets developers add effects and test them with simulated inputs without accessing the hardware directly
+
+**Tech:** `Swift` · `SwiftUI` · `Swift Package Manager`
+
+---
 
 ### ⏱️ [Time Partner](./projects/time-partner.md)
 
