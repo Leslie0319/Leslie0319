@@ -8,13 +8,13 @@ I founded **Zero Matrix Technology**, where I work on software projects involvin
 
 ### 🌇 [Afterglow · 余晖](https://github.com/Leslie0319/Afterglow)
 
-A native macOS menu bar app that turns taps on the space bar into looping light patterns for the Apple logo on a MacBook Pro. Hardware control is experimental and limited to select models. Other Macs can preview the effects on screen.
+Afterglow controls the illuminated Apple logo on [supported MacBook Pro models](https://github.com/Leslie0319/Afterglow/blob/main/Docs/Hardware.md) from the macOS menu bar. Set a steady glow, let it breathe, or tap out a rhythm to loop and share.
 
 **Engineering highlights**
 
-- Records the timing of up to 16 taps and encodes the rhythm as a short, shareable text string
-- Supports steady light, breathing effects, and custom rhythms through a shared brightness controller
-- Lets developers add effects and test them with simulated inputs without accessing the hardware directly
+- A short text code stores the gaps between taps. Try `AG1/480-480-1200` for three flashes followed by a longer pause.
+- A feedback loop adjusts each fade to the logo’s current brightness without changing display settings.
+- The lid light and the SwiftUI preview share a timing engine, so you can try the same patterns on other Macs.
 
 **Tech:** `Swift` · `SwiftUI` · `Swift Package Manager`
 
