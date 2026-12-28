@@ -6,17 +6,13 @@ I founded **Zero Matrix Technology**, where I work on software projects involvin
 
 ## Featured Projects
 
-### 🌇 [Afterglow · 余晖](https://github.com/Leslie0319/Afterglow)
+### <img src="https://raw.githubusercontent.com/Leslie0319/Afterglow/main/Brand/AppIcon-256.png" alt="" width="30" height="30" align="absmiddle"> [Afterglow · 余晖](https://github.com/Leslie0319/Afterglow)
 
-Afterglow controls the illuminated Apple logo on [supported MacBook Pro models](https://github.com/Leslie0319/Afterglow/blob/main/Docs/Hardware.md) from the macOS menu bar. Set a steady glow, let it breathe, or tap out a rhythm to loop and share.
+Tap a rhythm on the space bar and the Apple logo on your MacBook Pro pulses in time. Afterglow is a native macOS menu bar app for [supported models](https://github.com/Leslie0319/Afterglow#will-it-work-on-my-mac). Other Macs can preview the same effects on screen.
 
-**Engineering highlights**
+I built the SwiftUI preview and the lid controller around the same timing engine. A rhythm fits in one line of text, so you can send a friend three flashes and a pause with `AG1/480-480-1200`.
 
-- A short text code stores the gaps between taps. Try `AG1/480-480-1200` for three flashes followed by a longer pause.
-- A feedback loop adjusts each fade to the logo’s current brightness without changing display settings.
-- The lid light and the SwiftUI preview share a timing engine, so you can try the same patterns on other Macs.
-
-**Tech:** `Swift` · `SwiftUI` · `Swift Package Manager`
+[Get started](https://github.com/Leslie0319/Afterglow#get-started) · [中文介绍](https://github.com/Leslie0319/Afterglow/blob/main/README.zh-CN.md) · [Download source](https://github.com/Leslie0319/Afterglow/archive/refs/heads/main.zip)
 
 ---
 
